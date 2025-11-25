@@ -1,0 +1,3 @@
+type Regable interface {
+	Regar()
+}

@@ -1,0 +1,3 @@
+type Venta interface {
+	Vender()
+}
